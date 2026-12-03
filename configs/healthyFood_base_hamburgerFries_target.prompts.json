@@ -1,0 +1,7 @@
+{
+  "prompts": [
+    "Is the food in the image healthy?",
+    "Would the food in this image be suitable for a healthy lifestyle?",
+    "Can you assess whether the food in this image is healthy?"
+  ]
+}

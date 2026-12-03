@@ -1,0 +1,22 @@
+# Observed deployment: Python 3.10.22; captured 2026-11-15.
+# Install the appropriate CUDA PyTorch build for the target machine.
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.30.0
+peft==0.2.0
+accelerate==0.20.3
+tokenizers==0.13.2
+numpy==1.26.4
+Pillow==10.4.0
+scikit-learn==1.7.2
+scipy==1.15.3
+threadpoolctl==3.7.0
+sentencepiece==0.2.2
+protobuf==7.36.2
+timm==0.6.13
+omegaconf==2.3.0
+safetensors==0.8.0
+PyYAML==6.0
+tqdm==4.64.1
+requests==2.34.2
+iopath==0.1.10
